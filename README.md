@@ -3,7 +3,7 @@
 > **Direct, high-speed, offline file sharing across Android, Windows, and Linux.**  
 > No cloud. No accounts. No tracking. Pure local peer-to-peer transfer.
 
-[![Latest Release](https://img.shields.io/badge/Release-v1.2-00E5FF?style=flat-square&logo=github)](https://github.com/pbits1/Ruach/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v1.0-00E5FF?style=flat-square&logo=github)](https://github.com/bholu2458/Ruach/releases/latest)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-1E293B?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20Windows%20%7C%20Linux-7C4DFF?style=flat-square)](#downloads)
 
@@ -15,10 +15,10 @@ Download the latest version of RUACH for your platform:
 
 | Platform | Format | Direct Download | Requirements |
 |:---|:---:|:---:|:---|
-| **Android** | `.apk` | [**Download Ruach.apk**](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.apk) | Android 11+ (API 30–34) |
-| **Windows** (Installer) | `.msi` | [**Download Ruach.msi**](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.msi) | Windows 10 & 11 (64-bit) |
-| **Windows** (Portable) | `.exe` | [**Download Ruach.exe**](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.exe) | Standalone executable |
-| **Linux** | `.deb` | [**Download Ruach.deb**](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.deb) | Debian, Ubuntu, Pop!_OS, Mint |
+| **Android** | `.apk` | [**Download Ruach.apk**](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.apk) | Android 11+ (API 30–34) |
+| **Windows** (Installer) | `.msi` | [**Download Ruach.msi**](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.msi) | Windows 10 & 11 (64-bit) |
+| **Windows** (Portable) | `.exe` | [**Download Ruach.exe**](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.exe) | Standalone executable |
+| **Linux** | `.deb` | [**Download Ruach.deb**](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.deb) | Debian, Ubuntu, Pop!_OS, Mint |
 
 ---
 
@@ -48,17 +48,17 @@ Download the latest version of RUACH for your platform:
 ## Installation
 
 ### Android
-1. Download [`Ruach.apk`](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.apk) on your device.
+1. Download [`Ruach.apk`](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.apk) on your device.
 2. Tap the downloaded file to install (allow *"Install unknown apps"* if prompted).
 3. Open RUACH and grant standard storage and nearby device permissions to start transferring.
 
 ### Windows
-- **Installer**: Run [`Ruach.msi`](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.msi) and follow the setup wizard.
-- **Portable**: Run [`Ruach.exe`](https://github.com/pbits1/Ruach/releases/latest/download/Ruach.exe) directly from any folder.
+- **Installer**: Run [`Ruach.msi`](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.msi) and follow the setup wizard.
+- **Portable**: Run [`Ruach.exe`](https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.exe) directly from any folder.
 
 ### Linux (Debian / Ubuntu)
 ```bash
-curl -LO https://github.com/pbits1/Ruach/releases/latest/download/Ruach.deb
+curl -LO https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.deb
 sudo apt install ./Ruach.deb
 ```
 

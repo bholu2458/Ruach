@@ -1,8 +1,8 @@
 {
-  "version": "1.3",
-  "buildNumber": 4,
-  "releaseDate": "2026-12-01",
-  "downloadUrl": "https://github.com/pbits1/Ruach/releases/latest/download/Ruach.apk",
+  "version": "1.0",
+  "buildNumber": 1,
+  "releaseDate": "2026-12-03",
+  "downloadUrl": "https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.apk",
   "changelog": [
     "High-speed local streaming across Android, Linux, and Windows",
     "Optimized transfer engine with lower memory footprint",
