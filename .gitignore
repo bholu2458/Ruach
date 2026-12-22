@@ -1,0 +1,33 @@
+# Secrets & Signing Material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.crt
+*.cer
+*.pass
+keystore.pass
+
+# Binary Packages (attached via GitHub Releases, never tracked in Git)
+*.apk
+*.aab
+*.deb
+*.msi
+*.exe
+*.idsig
+
+# OS & Temp Files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+*.swp
+.claude/
+.vscode/
+.idea/

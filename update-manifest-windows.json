@@ -1,0 +1,17 @@
+{
+  "version": "1.3",
+  "buildNumber": 4,
+  "releaseDate": "2026-12-22",
+  "downloadUrl": "https://github.com/bholu2458/Ruach/releases/latest/download/Ruach.msi",
+  "changelog": [
+    "Smoother file browsing and faster UI responsiveness for large shared folders and rapid multi-file transfers",
+    "Stronger session security, device identity checks, and safer file-sharing and updater protections",
+    "More reliable transfer queue handling, disk-space reservations, and accurate pause/retry states",
+    "Improved WebLink browser sharing, stricter PIN input handling, and smoother archive downloads",
+    "Refined Android and Desktop navigation, safer keyboard shortcuts, and broader reliability fixes"
+  ],
+  "minimumVersion": "1.0",
+  "fileSha256": "a02ac7bf9e3e02db545d517243aefd14a5dcb89873b05f938a4f3ba9d3ec1ced",
+  "manifestSignature": "emkDM5Y7ii0GHbbNIPy9/wdoTl1DNOQ5shGeOhcauRyuSfyzuft80XVvk4W0Qpc5ExJeW7NMN2ppjAXebAlACg==",
+  "platform": "windows"
+}
